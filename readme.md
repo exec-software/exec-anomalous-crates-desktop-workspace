@@ -1,6 +1,6 @@
 # anomalous-crates-desktop-workspace
 
-anomalous-desktop-workspace. This unit mounts at `crates/desktop-workspace` in
+Window layout and workspace state for the Anomalous desktop. This unit mounts at `crates/desktop-workspace` in
 [Anomalous](https://github.com/exec-software/exec-anomalous).
 
 ## Build and test
